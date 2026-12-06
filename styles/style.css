@@ -24,6 +24,46 @@ body {
 	padding: 0 32px;
 }
 
+.btn {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 16px;
+
+	border: 1px solid #fff;
+	border-radius: 3px;
+	padding: 14px 20px;
+	border: 1px solid rgba(255, 255, 255, 0.3);
+	background-color: rgba(0, 0, 0, 0.2);
+	backdrop-filter: blur(2px);
+	font-size: 1.2em;
+	text-decoration: none;
+	color: inherit;
+	letter-spacing: 0.01em;
+
+	pointer-events: auto;
+	transition: all 0.3s ease-out;
+}
+
+.btn__icon {
+	width: 8px;
+	height: 10px;
+	fill: currentColor;
+	opacity: 0.7;
+	transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.btn:hover .btn__icon {
+	transform: translateX(4px);
+	opacity: 1;
+}
+
+.btn:hover {
+	background-color: #fff;
+	color: #0b0d12;
+	border-color: #fff;
+}
+
 
 /* Hero */
 
@@ -404,6 +444,7 @@ body {
 
 .hero__content,
 .collection__content {
+	pointer-events: none;
 	z-index: 10;
 }
 
@@ -421,48 +462,6 @@ body {
 	line-height: 134%;
 	letter-spacing: 0.05em;
 	margin-bottom: 29px;
-}
-
-.hero__content-btn,
-.collection__content-btn {
-	display: inline-flex;
-	align-items: center;
-	gap: 24px;
-
-	border: 1px solid #fff;
-	border-radius: 3px;
-	padding: 14px 20px;
-	border: 1px solid rgba(255, 255, 255, 0.3);
-	background-color: rgba(0, 0, 0, 0.2);
-	backdrop-filter: blur(2px);
-	font-size: 1.2em;
-	text-decoration: none;
-	color: inherit;
-	letter-spacing: 0.01em;
-
-	transition: all 0.3s ease-out;
-}
-
-.hero__content-btn-icon,
-.collection__content-btn-icon {
-	width: 8px;
-	height: 10px;
-	fill: currentColor;
-	opacity: 0.7;
-	transition: transform 0.3s ease, opacity 0.3s ease;
-}
-
-.hero__content-btn:hover,
-.collection__content-btn:hover {
-	background-color: #fff;
-	color: #0b0d12;
-	border-color: #fff;
-}
-
-.hero__content-btn:hover .hero__content-btn-icon,
-.collection__content-btn:hover .collection__content-btn-icon {
-	transform: translateX(4px);
-	opacity: 1;
 }
 
 
@@ -604,16 +603,6 @@ body {
 	font-weight: 400;
 }
 
-.hero__content,
-.collection__content {
-	pointer-events: none;
-}
-
-.hero__content-btn,
-.collection__content-btn {
-	pointer-events: auto;
-}
-
 .gear__wrapper {
 	display: flex;
 	justify-content: center;
@@ -663,4 +652,52 @@ body {
 	font-size: 1.1em;
 	line-height: 191%;
 	letter-spacing: 0.08em;
+}
+
+
+.bestsellers__container {
+	display: flex;
+}
+
+.bestsellers__content {
+	width: 100%;
+	background-color: #23293C;
+	padding-top: 187px;
+	padding-bottom: 60px;
+}
+
+.bestsellers__info {
+	position: relative;
+	width: 88.5%;
+	height: 100%;
+	margin: 0 auto;
+	font-weight: 400;
+}
+.bestsellers__btns {
+	position: absolute;
+	bottom: 0;
+
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.bestsellers__btn {
+	width: 100%;
+}
+.bestsellers__btn-icon {
+	margin-left: auto;
+}
+
+.bestsellers__title {
+	font-size: 6.7em;
+	line-height: 95%;
+	letter-spacing: 0.03em;
+	padding-bottom: 41px;
+}
+
+.bestsellers__description {
+	font-size: 1.4em;
+	line-height: 134%;
+	letter-spacing: 0.05em;
 }
