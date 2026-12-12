@@ -673,6 +673,7 @@ body {
 	margin: 0 auto;
 	font-weight: 400;
 }
+
 .bestsellers__btns {
 	position: absolute;
 	bottom: 0;
@@ -685,6 +686,7 @@ body {
 .bestsellers__btn {
 	width: 100%;
 }
+
 .bestsellers__btn-icon {
 	margin-left: auto;
 }
@@ -700,4 +702,59 @@ body {
 	font-size: 1.4em;
 	line-height: 134%;
 	letter-spacing: 0.05em;
+}
+
+.bestsellers-products {
+	color: #191919;
+	padding-top: 100px;
+	padding-bottom: 147px;
+	font-weight: 400;
+	overflow: hidden;
+}
+
+.bestsellers-products__header {
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 29px;
+}
+.bestsellers-products__swiper-wrapper {
+	flex: 1;
+	min-width: 0;
+}
+.bestsellers-products__swiper {
+	display: flex;
+	gap: 21px;
+	scroll-behavior: smooth;
+	padding-right: 32px;
+	scrollbar-width: none;
+} 
+
+.bestsellers-products__title {
+	font-size: 3.2em;
+	line-height: 120%;
+	letter-spacing: 0.06em;
+}
+
+.bestsellers-products__product-image {
+	width: 261px;
+	height: 281px;
+	object-fit: contain;
+	margin-bottom: 20px;
+}
+
+.bestsellers-products__product-title {
+	font-weight: 400;
+	font-size: 1.1em;
+	line-height: 144%;
+	letter-spacing: 0.08em;
+	margin-bottom: 6px;
+}
+
+.bestsellers-products__product-price {
+	font-size: 1.2em;
+	line-height: 130%;
+	letter-spacing: 0.04em;
+}
+.bestsellers-products__product {
+	flex: 0 0 261px;
 }
